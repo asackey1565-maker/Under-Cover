@@ -1,0 +1,8 @@
+undercover-app/
+├── client/
+├── server/
+├── database/        (if it has setup files)
+├── docker-compose.yml
+├── start.sh
+├── stop.sh
+├── README.md
